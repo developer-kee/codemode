@@ -7,6 +7,6 @@
   "dependencies": {
     "@modelcontextprotocol/server-filesystem": "2.4.0",
     "@notionhq/notion-mcp-server": "2.6.1",
-    "@playwright/mcp": "0.0.86"
+    "@playwright/mcp": "0.0.87"
   }
 }
