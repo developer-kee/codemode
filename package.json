@@ -24,7 +24,7 @@
                 },
     "license":  "MIT",
     "dependencies":  {
-                         "@modelcontextprotocol/sdk":  "^1.32.2",
+                         "@modelcontextprotocol/sdk":  "^1.32.3",
                          "ajv":  "^8.20.0",
                          "json-schema-to-typescript":  "^16.0.0",
                          "quickjs-emscripten":  "^0.32.0",
